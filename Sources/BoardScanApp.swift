@@ -4,7 +4,7 @@ import QuickLook
 
 @main
 struct BoardScanApp: App {
-    var body: some Scene {
+    var body: some SwiftUI.Scene {
         WindowGroup { ContentView() }
     }
 }
