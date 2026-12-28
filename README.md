@@ -29,8 +29,15 @@ With a free Apple ID the app expires after 7 days. Sideload it again to renew it
 2. Tap **New scan**, **Find board**, then **Start capturing**.
 3. Move slowly around the board. Do a second pass from a different height.
 4. After at least 20 photos, tap **Finish and build** and keep the app open.
+5. Tap **View 3D model** to look at it.
 
 Photos and the model (`board.usdz`) are saved in Files > On My iPhone > BoardScan.
+
+## What is in this repo
+
+- `Sources/BoardScanApp.swift`: the whole app
+- `project.yml`: the Xcode project, made with XcodeGen
+- `.github/workflows/build.yml`: builds the `.ipa` on GitHub, so no Mac is needed
 
 ## Limits
 
